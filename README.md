@@ -1,6 +1,8 @@
-# URBNMIND Studio
+# URBNMIND Studio par Adriano Bosso
 
 Boutique streetwear de démonstration inspirée de la vidéo fournie. Interface française, design responsive, photos locales et aucun paiement réel.
+
+[Ouvrir la boutique en ligne](https://urbnmind-studio-bosso.etherealpastry8.chatgpt.site/)
 
 ## Utilisation
 

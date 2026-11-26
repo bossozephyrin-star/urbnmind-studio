@@ -15,3 +15,15 @@ dialog{border:0;padding:0;color:var(--ink);box-shadow:0 15px 100px #0002;max-hei
 @media(max-width:600px){.product-badge{max-width:calc(100% - 47px);font-size:10px}.hero-cta{gap:12px}.hero-cta .text-link{font-size:13px}.catalog-caption{font-size:11px}}
 
 @media(max-width:600px){.arch-three{right:5%}.quick-add{background:#fff;color:#17271f;box-shadow:0 1px 6px #0001}}
+
+.hero .hero-byline {
+  flex-wrap: wrap;
+  column-gap: .45rem;
+  row-gap: .2rem;
+  color: var(--green);
+  font-size: .875rem;
+  letter-spacing: .02em;
+  font-weight: 500;
+}
+.hero-byline strong { font-weight: 700; }
+.hero-byline .small-line { margin-right: .3rem; }
