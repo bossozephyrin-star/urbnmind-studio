@@ -1,0 +1,24 @@
+{
+  "origin": "http://127.0.0.1:4173",
+  "seller": {
+    "name": "Vendeur de test",
+    "email": "support@example.com",
+    "terms": "https://example.com/conditions",
+    "returns": "https://example.com/livraison-retours",
+    "privacy": "https://example.com/confidentialite",
+    "legal": "https://example.com/mentions-legales"
+  },
+  "shipping": { "countries": ["FR"], "price": 490 },
+  "products": [
+    {
+      "id": "tee-test",
+      "name": "T-shirt de test",
+      "description": "Référence illustrative pour tester la commande.",
+      "image": "tee.jpg",
+      "category": "Unisexe",
+      "color": "Blanc",
+      "price": 3500,
+      "stock": { "S": 3, "M": 5, "L": 2 }
+    }
+  ]
+}

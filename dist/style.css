@@ -27,3 +27,9 @@ dialog{border:0;padding:0;color:var(--ink);box-shadow:0 15px 100px #0002;max-hei
 }
 .hero-byline strong { font-weight: 700; }
 .hero-byline .small-line { margin-right: .3rem; }
+
+.merchant-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding-bottom: 1.5rem; }
+.merchant-links a { font-size: .875rem; text-decoration: underline; text-underline-offset: .2em; }
+.checkout-shipping { margin: 1rem 0 0; font-size: .875rem; }
+button:disabled { cursor: not-allowed; }
+.button:disabled { opacity: .65; transform: none; }

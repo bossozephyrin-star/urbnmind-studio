@@ -4,3 +4,5 @@ node_modules/
 .DS_Store
 *.zip
 test-results/
+data/
+shop.config.json

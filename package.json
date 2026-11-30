@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Boutique streetwear de démonstration, sans dépendance runtime",
-  "scripts": { "dev": "node server.mjs", "test": "node --test tests/*.test.mjs", "check": "node --check dist/app.js" },
-  "engines": { "node": ">=20" }
+  "description": "Boutique streetwear URBNMIND avec démonstration et intégration Stripe Checkout",
+  "scripts": { "start": "node server.mjs", "dev": "node server.mjs", "test": "node --test tests/*.test.mjs", "check": "node --check dist/app.js && node --check dist/checkout.js && node --check server.mjs && node --check server/shop.mjs && node --check server/stripe.mjs" },
+  "engines": { "node": ">=22.17" }
 }
